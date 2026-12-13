@@ -34,14 +34,6 @@ alt + tab is bypassed and will continue to work normally.
 | t | backspace |
 | g | delete |
 
-### Clipboard
-| key | action |
-|---|---|
-| z | undo |
-| x | cut |
-| c | copy |
-| v | paste |
-
 ### Mouse Emulation
 | key | action |
 |---|---|
@@ -50,3 +42,13 @@ alt + tab is bypassed and will continue to work normally.
 | l | right mouse button |
 | i | scroll down |
 | o | scroll up |
+
+### Menu
+| key | action |
+|---|---|
+| m | menu |
+
+### Text
+| key | action | why |
+|---|---|
+| p | -> | php uses this text a lot |
