@@ -50,5 +50,5 @@ alt + tab is bypassed and will continue to work normally.
 
 ### Text
 | key | action | why |
-|---|---|
+|---|---|---|
 | p | -> | php uses this text a lot |
